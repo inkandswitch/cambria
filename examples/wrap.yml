@@ -1,0 +1,2 @@
+lens:
+  - wrap: { name: assignee }
